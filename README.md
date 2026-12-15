@@ -1,5 +1,10 @@
 # FarOut 2027 Bucket-List Expedition Cost & Permit Benchmarks (30 Datasets)
 
+## New (Dec 2026): 70 Multi-Day Expeditions & 12 Operator Comparison Hubs (Live 2027 Schedules)
+
+- **Full 70-Route Live 2027 Index:** [JSON](data/2027-multi-day-expeditions-operator-index.json) | [CSV](data/2027-multi-day-expeditions-operator-index.csv) | [Markdown Report](reports/2027-top-routes-booking-index.md)
+- **12 Operator Comparison Hubs (2027):** [Serengeti Great Migration](https://farout.now/expeditions/operators/serengeti/2027), [Uganda & Rwanda Gorilla Trekking](https://farout.now/expeditions/operators/gorilla-trekking/2027), [Kilimanjaro](https://farout.now/expeditions/operators/kilimanjaro/2027), [Everest Base Camp](https://farout.now/expeditions/operators/everest-base-camp/2027), [Island Peak & Mera Peak](https://farout.now/expeditions/operators/himalayan-peaks/2027), [Manaslu & Upper Mustang](https://farout.now/expeditions/operators/manaslu-mustang/2027), [Annapurna](https://farout.now/expeditions/operators/annapurna/2027), [Nepal Treks](https://farout.now/expeditions/operators/nepal/2027), [Mount Meru & Mount Kenya](https://farout.now/expeditions/operators/mount-meru-kenya/2027), [Inca Trail](https://farout.now/expeditions/operators/inca-trail/2027), [Peru Treks](https://farout.now/expeditions/operators/peru/2027), [Lost City Trek](https://farout.now/expeditions/operators/lost-city/2027)
+- **Live Exact-Date & Group-Size Chooser:** Every route links straight to live 2027 start dates, 1 to 12 adult pricing, and pre-click schedule verification at [farout.now/expeditions/2027](https://farout.now/expeditions/2027).
 Thirty open, citable 2027 benchmark reports (house-styled PDFs, CSVs, JSON datasets, and Markdown tables) compiled from [FarOut](https://farout.now/data)'s verified catalogue of 661 extreme experiences and 170 multi-day expedition routes.
 
 - **Publisher:** FarOut (https://farout.now)
