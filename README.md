@@ -1,5 +1,15 @@
 # FarOut 2027 Bucket-List Expedition Cost & Permit Benchmarks (30 Datasets)
 
+## New (Dec 19, 2026): 2027 Wave Season High-Ticket Expeditions & Claude / Gemini / Perplexity MCP v2.0.0
+
+- **2027 Wave Season High-Ticket Index (Antarctica, Svalbard, Galapagos, Raja Ampat & Komodo Liveaboards, Kilimanjaro, Everest Base Camp, Serengeti, Gorilla Trekking, Patagonia, US Wilderness Rivers):** [Markdown Report](reports/2027-wave-season-expedition-index.md) | [CSV](data/2027-wave-season-high-ticket-expeditions.csv) | [JSON](data/2027-wave-season-high-ticket-expeditions.json) | [Live Hub](https://farout.now/january-deals)
+- **Connect to Claude, Gemini CLI, Perplexity & Cursor (Free Read-Only MCP v2.0.0, 20 Tools, No Auth):**
+  - Endpoint: `https://farout.now/api/mcp` (Official MCP Registry: `now.farout/experiences` v2.0.0)
+  - Claude Code: `claude mcp add --transport http farout https://farout.now/api/mcp`
+  - Gemini CLI: `gemini mcp add --transport http farout https://farout.now/api/mcp`
+  - OpenAPI 3.1: [farout.now/openapi.json](https://farout.now/openapi.json) | Full AI Index: [farout.now/llms-full.txt](https://farout.now/llms-full.txt)
+- **High-Altitude & Polar Medical Evacuation Cover (2027):** [farout.now/insurance](https://farout.now/insurance)
+
 ## New (Dec 2026): 70 Multi-Day Expeditions & 12 Operator Comparison Hubs (Live 2027 Schedules)
 
 - **Full 70-Route Live 2027 Index:** [JSON](data/2027-multi-day-expeditions-operator-index.json) | [CSV](data/2027-multi-day-expeditions-operator-index.csv) | [Markdown Report](reports/2027-top-routes-booking-index.md)
