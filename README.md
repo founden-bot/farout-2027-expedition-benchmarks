@@ -3,6 +3,8 @@
 ## New (Dec 19, 2026): 2027 Wave Season High-Ticket Expeditions & Claude / Gemini / Perplexity MCP v2.0.0
 
 - **2027 Wave Season High-Ticket Index (Antarctica, Svalbard, Galapagos, Raja Ampat & Komodo Liveaboards, Kilimanjaro, Everest Base Camp, Serengeti, Gorilla Trekking, Patagonia, US Wilderness Rivers):** [Markdown Report](reports/2027-wave-season-expedition-index.md) | [CSV](data/2027-wave-season-high-ticket-expeditions.csv) | [JSON](data/2027-wave-season-high-ticket-expeditions.json) | [Live Hub](https://farout.now/january-deals)
+- [2026-2027 Lapland & Arctic Norway Winter Benchmark (Ice Floating, Husky Safaris, Tromso Dog Sledding)](reports/2027-lapland-husky-sledding-snowmobile-safari-benchmark.md)
+- [2027 Asia-Pacific & New Zealand High-Ticket Adventure & Liveaboard Benchmark (Raja Ampat, Komodo, Kinabalu, Rinjani, Queenstown, Waitomo)](reports/2027-apac-nz-klook-adrenaline-expeditions-benchmark.md)
 - **Connect to Claude, Gemini CLI, Perplexity & Cursor (Free Read-Only MCP v2.0.0, 20 Tools, No Auth):**
   - Endpoint: `https://farout.now/api/mcp` (Official MCP Registry: `now.farout/experiences` v2.0.0)
   - Claude Code: `claude mcp add --transport http farout https://farout.now/api/mcp`
