@@ -6,7 +6,7 @@ Live-verified winter pricing for the three highest-demand Arctic experiences in 
 - **Publisher:** [FarOut](https://farout.now/places/europe) | **License:** CC BY 4.0 (attribute FarOut, https://farout.now/data)
 - **MCP Server (Free, Read-Only, 20 Tools):** `https://farout.now/api/mcp`
 
-## 1. Arctic Ice Floating in Rovaniemi (Finland) — 5 Floats Compared (€109 to €132)
+## 1. Arctic Ice Floating in Rovaniemi (Finland): 5 Floats Compared (€109 to €132)
 
 Live comparison page with open dates: [Arctic Ice Floating in Rovaniemi](https://farout.now/expeditions/arctic-ice-floating-rovaniemi)
 
@@ -23,7 +23,7 @@ Live comparison page with open dates: [Arctic Ice Floating in Rovaniemi](https:/
 | Safartica | €132 | 3 h | 4.8 (11) |
 | Wonderlapland | €110 | 3 h | 4.0 (4) |
 
-## 2. Self-Drive Husky Safaris in Rovaniemi (Finland) — 8 Kennels Compared (€143 to €249)
+## 2. Self-Drive Husky Safaris in Rovaniemi (Finland): 8 Kennels Compared (€143 to €249)
 
 Live comparison page with open dates: [Rovaniemi Self-Drive Husky Safaris](https://farout.now/expeditions/rovaniemi-husky-safari-self-drive)
 
@@ -41,7 +41,7 @@ Live comparison page with open dates: [Rovaniemi Self-Drive Husky Safaris](https
 | Lapland Royal Adventures | €199 | 4 h | 4.5 (6) |
 | Rovaniemi Insider | €143 | 4 h | 5.0 (1) |
 
-## 3. Dog Sledding from Tromso (Norway) — 6 Trips Compared (NOK 2,590 to 3,950)
+## 3. Dog Sledding from Tromso (Norway): 6 Trips Compared (NOK 2,590 to 3,950)
 
 Live comparison page with open dates: [Dog Sledding from Tromso](https://farout.now/expeditions/tromso-dog-sledding)
 
