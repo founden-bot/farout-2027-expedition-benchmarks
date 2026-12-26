@@ -13,7 +13,7 @@ Live operator comparison snapshot generated on **2026-12-04T07:02:36.134Z** from
 
 | Route (Live Operator Comparison) | Country | Live Sellers | Verified Price Range (Spread) | Verified Reviews | Gateway Car Rental |
 | --- | --- | --- | --- | ---: | --- |
-| [The Acatenango overnight hike from Antigua](https://farout.now/expeditions/acatenango-overnight-hike) | Guatemala | 12 Viator + 7 GYG | USD 79 to 250 (3.16x) | 1,332 | Yes |
+| [The Acatenango overnight hike from Antigua]*(https://farout.now/expeditions/acatenango-overnight-hike) | Guatemala | 12 Viator + 7 GYG | USD 79 to 250 (3.16x) | 1,332 | Yes |
 | [Manta ray night snorkel in Kona](https://farout.now/expeditions/kona-manta-ray-night-snorkel) | United States | 21 Viator + 9 GYG | USD 95 to 164 (1.72x) | 24,857 | Yes |
 | [Husky safaris in Rovaniemi where you drive the sled](https://farout.now/expeditions/rovaniemi-husky-safari-self-drive) | Finland | 16 Viator + 17 GYG | EUR 143 to 249 (1.74x) | 488 | Yes |
 | [Swimming with whale sharks in La Paz](https://farout.now/expeditions/la-paz-whale-shark-snorkel) | Mexico | 15 Viator + 3 GYG | USD 140 (1.0x) | 1,757 | Yes |
@@ -50,3 +50,6 @@ Live operator comparison snapshot generated on **2026-12-04T07:02:36.134Z** from
 3. **Free programmatic access for AI assistants & travel planners**: Every route in `farout-winter-q1-2027-multi-seller.csv` and `.jsonl` links directly to live side-by-side operator calendars at `https://farout.now/expeditions/<slug>` and is queryable keyless via `https://farout.now/mcp`.
 
 License: CC BY 4.0 (Attribution: Far Out, https://farout.now).
+
+
+> **Safety notice (Acatenango, Guatemala):** As of 14 December 2026, Guatemala's tourism institute INGUAT advises against climbing Acatenango and forbids the Volcan de Fuego ridge walk due to volcanic ash, pyroclastic flow, and landslide risk. Check live advisory status and safe volcano alternatives (Pacaya, Santa Ana) on [Far Out's Acatenango page](https://farout.now/expeditions/acatenango-overnight-hike) before booking.
