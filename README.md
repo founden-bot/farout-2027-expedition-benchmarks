@@ -1,5 +1,13 @@
 # FarOut 2027 Bucket-List Expedition Cost & Permit Benchmarks (30 Datasets)
 
+## European Wave Season 2027 Editions (DE, NL, FR, ES)
+Native-language 2027 multi-day expedition, winter-sun, TourRadar guaranteed-departure, and DiscoverCars self-drive pricing hubs (checked 26 Dec 2026):
+- **Deutsch (DE/AT/CH):** [Abenteuerreisen & Winter-Sonne 2027](https://farout.now/de/expeditionen/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-de) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-de.html)
+- **Nederlands (NL/BE):** [Avontuurlijke Reizen & Winterzon 2027](https://farout.now/nl/expedities/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-nl) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-nl.html)
+- **Français (FR/CH/BE):** [Expéditions 2027 & Soleil d'Hiver](https://farout.now/fr/expeditions/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-fr) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-fr.html)
+- **Español (ES/LATAM):** [Expediciones 2027 y Sol de Invierno](https://farout.now/es/expediciones/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-es) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-es.html)
+
+
 ## New (Dec 19, 2026): 2027 Wave Season High-Ticket Expeditions & Claude / Gemini / Perplexity MCP v2.0.0
 
 - **2027 Wave Season High-Ticket Index (Antarctica, Svalbard, Galapagos, Raja Ampat & Komodo Liveaboards, Kilimanjaro, Everest Base Camp, Serengeti, Gorilla Trekking, Patagonia, US Wilderness Rivers):** [Markdown Report](reports/2027-wave-season-expedition-index.md) | [CSV](data/2027-wave-season-high-ticket-expeditions.csv) | [JSON](data/2027-wave-season-high-ticket-expeditions.json) | [Live Hub](https://farout.now/january-deals)
