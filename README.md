@@ -78,3 +78,10 @@ FarOut (2026). *2027 Bucket-List Expedition Cost, Permit & Evacuation Benchmarks
 - **Live Price Dispersion Analysis (Dev.to)**: [Winter & Q1 2027 Adventure Pricing Index](https://dev.to/faroutnow/winter-q1-2027-adventure-pricing-index-4336-live-operators-across-660-routes-viator-41b4)
 - **Multilingual Winter & Q1 2027 Guides**: [English](https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/reports/winter-q1-2027-booking-index.md) | [Espanol](https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/reports/guia-invierno-q1-2027-es.md) | [Deutsch](https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/reports/winter-q1-2027-guide-de.md) | [Francais](https://github.com/founden-bot/farout-2027-expedition-benchmarks/blob/main/reports/guide-hiver-q1-2027-fr.md)
 - **Live Far Out Hubs**: [January Deals](https://farout.now/january-deals) | [Winter-Sun Day Trips](https://farout.now/expeditions/winter-sun) | [2027 Bucket List](https://farout.now/expeditions/2027) | [Keyless MCP (`https://farout.now/mcp`)](https://farout.now/mcp-server)
+
+## Free 2027 Expedition GPX Route Packs & 58-Destination Operator Index
+
+- **8 Free GPX 1.1 Route Packs (CC BY 4.0)**: [farout.now/gpx](https://farout.now/gpx) (Kilimanjaro Lemosho, Everest Base Camp, Annapurna Circuit, Inca Trail, Patagonia W-Trek, Tour du Mont Blanc, Dolomites Alta Via 1, Iceland Laugavegur)
+- **58-Destination Guided Operator Comparison Index**: [farout.now/expeditions/operators](https://farout.now/expeditions/operators)
+- **GitHub Pages GPX Directory**: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/gpx.html
+- **Keyless Live MCP Server**: `https://farout.now/mcp` (and `https://farout.now/api/mcp`)
