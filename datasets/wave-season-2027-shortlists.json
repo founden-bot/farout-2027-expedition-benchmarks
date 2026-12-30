@@ -1,36 +1,28 @@
 {
-  "dataset": "FarOut Wave Season 2027 Operator Shortlists (EN/ES/DE/FR)",
-  "updated_at": "2026-12-30",
-  "license": "CC BY 4.0",
-  "canonical_index": {
-    "en": "https://farout.now/shortlists",
-    "es": "https://farout.now/es/listas",
-    "de": "https://farout.now/de/auswahl",
-    "fr": "https://farout.now/fr/selections"
-  },
-  "totals": {
-    "clusters": 9,
-    "pages_en_es_de_fr": 40,
-    "routes": 75,
-    "operators_compared": 668,
-    "direct_options": 278
-  },
-  "clusters": [
+  "generated_at": "2026-12-30",
+  "source": "https://farout.now/shortlists",
+  "mcp_endpoint": "https://farout.now/mcp",
+  "markdown_api": "https://farout.now/api/markdown?path=/shortlists",
+  "clusters": 11,
+  "pages_en_es_de_fr": 48,
+  "total_routes": 94,
+  "total_compared_operators": 840,
+  "total_booking_options": 338,
+  "shortlists": [
     {
       "slug": "arctic-northern-lights-husky-snowmobile-2027",
       "title": "Arctic Northern Lights, Husky & Snowmobile Shortlist (Jan to Mar 2027)",
       "short_title": "Arctic & Lapland Jan-Mar 2027",
       "season_window": "January to March 2027",
-      "region_kicker": "Norway, Finland & Sweden · Peak Arctic Winter",
       "routes_count": 10,
-      "operators_compared": 78,
-      "direct_options": 39,
+      "compared_operators": 78,
+      "booking_options": 39,
       "sellers": [
         "Viator",
         "GetYourGuide",
         "TourRadar"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22",
         "Trip.com",
@@ -41,91 +33,17 @@
         "en": "https://farout.now/shortlists/arctic-northern-lights-husky-snowmobile-2027",
         "es": "https://farout.now/es/listas/artico-auroras-trineo-motos-nieve-2027",
         "de": "https://farout.now/de/auswahl/arktis-nordlichter-husky-schneemobil-2027",
-        "fr": "https://farout.now/fr/selections/arctique-aurores-chiens-traineau-motoneige-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/arctic-northern-lights-husky-snowmobile-2027"
-      },
-      "routes": [
-        {
-          "slug": "tromso-dog-sledding",
-          "name": "Dog sledding from Tromsø",
-          "country": "Norway",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/tromso-dog-sledding"
-        },
-        {
-          "slug": "tromso-northern-lights-chase-small-group",
-          "name": "Tromso small-group Northern Lights chase with thermal suits and photos",
-          "country": "Norway",
-          "operators": 10,
-          "url": "https://farout.now/expeditions/tromso-northern-lights-chase-small-group"
-        },
-        {
-          "slug": "tromso-orca-safari-small-boat",
-          "name": "Orca safaris from Tromsø, Skjervøy and Alta",
-          "country": "Norway",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/tromso-orca-safari-small-boat"
-        },
-        {
-          "slug": "tromso-snowmobile-tour",
-          "name": "Snowmobile tours from Tromsø",
-          "country": "Norway",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/tromso-snowmobile-tour"
-        },
-        {
-          "slug": "rovaniemi-husky-safari-self-drive",
-          "name": "Husky safaris in Rovaniemi where you drive the sled",
-          "country": "Finland",
-          "operators": 15,
-          "url": "https://farout.now/expeditions/rovaniemi-husky-safari-self-drive"
-        },
-        {
-          "slug": "rovaniemi-snowmobile-safari",
-          "name": "Snowmobile safaris in Rovaniemi",
-          "country": "Finland",
-          "operators": 17,
-          "url": "https://farout.now/expeditions/rovaniemi-snowmobile-safari"
-        },
-        {
-          "slug": "korouoma-frozen-waterfalls-hike-rovaniemi",
-          "name": "Korouoma frozen waterfalls hike",
-          "country": "Finland",
-          "operators": 10,
-          "url": "https://farout.now/expeditions/korouoma-frozen-waterfalls-hike-rovaniemi"
-        },
-        {
-          "slug": "arctic-ice-floating-rovaniemi",
-          "name": "Arctic ice floating in Rovaniemi",
-          "country": "Finland",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/arctic-ice-floating-rovaniemi"
-        },
-        {
-          "slug": "levi-snowmobile-safari",
-          "name": "Snowmobile safaris in Levi",
-          "country": "Finland",
-          "operators": 6,
-          "url": "https://farout.now/expeditions/levi-snowmobile-safari"
-        },
-        {
-          "slug": "abisko-northern-lights-aurora-chase",
-          "name": "Abisko Northern Lights Aurora Chase",
-          "country": "Sweden",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/abisko-northern-lights-aurora-chase"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/arctique-aurores-chiens-traineau-motoneige-2027"
+      }
     },
     {
       "slug": "iceland-ice-caves-glaciers-silfra-2027",
       "title": "Iceland Ice Caves, Glacier Hikes & Silfra Shortlist (Jan to Mar 2027)",
       "short_title": "Iceland Glaciers & Caves 2027",
       "season_window": "January to March 2027",
-      "region_kicker": "Vatnajokull, Katla, Solheimajokull & Thingvellir",
       "routes_count": 5,
-      "operators_compared": 30,
-      "direct_options": 27,
+      "compared_operators": 30,
+      "booking_options": 27,
       "sellers": [
         "Viator",
         "GetYourGuide",
@@ -135,7 +53,7 @@
         "TourRadar",
         "Tiqets"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22",
         "SafetyWing",
@@ -145,63 +63,24 @@
         "en": "https://farout.now/shortlists/iceland-ice-caves-glaciers-silfra-2027",
         "es": "https://farout.now/es/listas/islandia-cuevas-hielo-glaciares-silfra-2027",
         "de": "https://farout.now/de/auswahl/island-eishoehlen-gletscher-silfra-2027",
-        "fr": "https://farout.now/fr/selections/islande-grottes-glace-glaciers-silfra-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/iceland-ice-caves-glaciers-silfra-2027"
-      },
-      "routes": [
-        {
-          "slug": "vatnajokull-ice-cave-tour",
-          "name": "Ice cave tours in Vatnajökull",
-          "country": "Iceland",
-          "operators": 11,
-          "url": "https://farout.now/expeditions/vatnajokull-ice-cave-tour"
-        },
-        {
-          "slug": "katla-ice-cave-tour-vik",
-          "name": "Katla ice cave tours from Vík",
-          "country": "Iceland",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/katla-ice-cave-tour-vik"
-        },
-        {
-          "slug": "solheimajokull-glacier-hike",
-          "name": "Sólheimajökull glacier hike",
-          "country": "Iceland",
-          "operators": 7,
-          "url": "https://farout.now/expeditions/solheimajokull-glacier-hike"
-        },
-        {
-          "slug": "silfra-snorkeling-thingvellir",
-          "name": "Snorkeling the Silfra fissure in Þingvellir",
-          "country": "Iceland",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/silfra-snorkeling-thingvellir"
-        },
-        {
-          "slug": "reykjavik-volcano-glacier-helicopter-landing",
-          "name": "Fly by helicopter over Reykjavik's volcanoes and land on a glacier",
-          "country": "Iceland",
-          "operators": 2,
-          "url": "https://farout.now/expeditions/reykjavik-volcano-glacier-helicopter-landing"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/islande-grottes-glace-glaciers-silfra-2027"
+      }
     },
     {
       "slug": "patagonia-glaciers-treks-2027",
       "title": "Patagonia Summer Glaciers & Treks Shortlist (Jan to Mar 2027)",
       "short_title": "Patagonia Glaciers & Treks 2027",
       "season_window": "January to March 2027",
-      "region_kicker": "El Calafate, Torres del Paine, El Chalten & Ushuaia",
       "routes_count": 7,
-      "operators_compared": 36,
-      "direct_options": 29,
+      "compared_operators": 36,
+      "booking_options": 29,
       "sellers": [
         "Viator",
         "GetYourGuide",
         "Nomades",
         "TourRadar"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22",
         "Trip.com",
@@ -212,75 +91,22 @@
         "en": "https://farout.now/shortlists/patagonia-glaciers-treks-2027",
         "es": "https://farout.now/es/listas/patagonia-glaciares-trekkings-2027",
         "de": "https://farout.now/de/auswahl/patagonien-gletscher-trekkings-2027",
-        "fr": "https://farout.now/fr/selections/patagonie-glaciers-treks-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/patagonia-glaciers-treks-2027"
-      },
-      "routes": [
-        {
-          "slug": "perito-moreno-minitrekking-el-calafate",
-          "name": "Perito Moreno Minitrekking from El Calafate",
-          "country": "Argentina",
-          "operators": 8,
-          "url": "https://farout.now/expeditions/perito-moreno-minitrekking-el-calafate"
-        },
-        {
-          "slug": "perito-moreno-big-ice-el-calafate",
-          "name": "Perito Moreno Big Ice from El Calafate",
-          "country": "Argentina",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/perito-moreno-big-ice-el-calafate"
-        },
-        {
-          "slug": "el-calafate-upsala-spegazzini-glaciers",
-          "name": "Upsala and Spegazzini glaciers boat from El Calafate",
-          "country": "Argentina",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/el-calafate-upsala-spegazzini-glaciers"
-        },
-        {
-          "slug": "grey-glacier-navigation-torres-del-paine",
-          "name": "Grey Glacier navigation boat in Torres del Paine",
-          "country": "Chile",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/grey-glacier-navigation-torres-del-paine"
-        },
-        {
-          "slug": "base-torres-day-hike-puerto-natales",
-          "name": "The Base Torres day hike from Puerto Natales",
-          "country": "Chile",
-          "operators": 8,
-          "url": "https://farout.now/expeditions/base-torres-day-hike-puerto-natales"
-        },
-        {
-          "slug": "laguna-de-los-tres-fitz-roy-day-hike",
-          "name": "The Laguna de los Tres hike to Fitz Roy from El Chaltén",
-          "country": "Argentina",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/laguna-de-los-tres-fitz-roy-day-hike"
-        },
-        {
-          "slug": "vinciguerra-glacier-trek-ushuaia",
-          "name": "Vinciguerra Glacier trek from Ushuaia",
-          "country": "Argentina",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/vinciguerra-glacier-trek-ushuaia"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/patagonie-glaciers-treks-2027"
+      }
     },
     {
       "slug": "winter-sun-reefs-canyons-volcanoes-2027",
       "title": "Winter-Sun Canyons, Reefs & Volcanoes Shortlist (Jan to Mar 2027)",
       "short_title": "Winter-Sun Peak Jan-Mar 2027",
       "season_window": "January to March 2027",
-      "region_kicker": "Oman, Red Sea, Guatemala, Thailand, Philippines & Canadian Rockies",
       "routes_count": 10,
-      "operators_compared": 52,
-      "direct_options": 30,
+      "compared_operators": 52,
+      "booking_options": 30,
       "sellers": [
         "Viator",
         "GetYourGuide"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22"
       ],
@@ -288,91 +114,17 @@
         "en": "https://farout.now/shortlists/winter-sun-reefs-canyons-volcanoes-2027",
         "es": "https://farout.now/es/listas/sol-invierno-arrecifes-canones-volcanes-2027",
         "de": "https://farout.now/de/auswahl/wintersonne-canyons-riffe-vulkane-2027",
-        "fr": "https://farout.now/fr/selections/soleil-hiver-canyons-recifs-volcans-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/winter-sun-reefs-canyons-volcanoes-2027"
-      },
-      "routes": [
-        {
-          "slug": "jebel-shams-grand-canyon-hike-oman",
-          "name": "Jebel Shams Grand Canyon and Balcony Walk from Muscat",
-          "country": "Oman",
-          "operators": 6,
-          "url": "https://farout.now/expeditions/jebel-shams-grand-canyon-hike-oman"
-        },
-        {
-          "slug": "wahiba-sands-wadi-bani-khalid-4x4-oman",
-          "name": "Wahiba Sands 4x4 dunes and Wadi Bani Khalid from Muscat",
-          "country": "Oman",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/wahiba-sands-wadi-bani-khalid-4x4-oman"
-        },
-        {
-          "slug": "marsa-alam-samadai-dolphin-house-snorkel",
-          "name": "Samadai Dolphin House reef snorkeling from Marsa Alam",
-          "country": "Egypt",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/marsa-alam-samadai-dolphin-house-snorkel"
-        },
-        {
-          "slug": "marsa-alam-sataya-dolphin-house-snorkel",
-          "name": "Sataya Dolphin Reef snorkeling boat from Marsa Alam",
-          "country": "Egypt",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/marsa-alam-sataya-dolphin-house-snorkel"
-        },
-        {
-          "slug": "dahab-blue-hole-colored-canyon-snorkel",
-          "name": "Dahab Blue Hole snorkeling and Colored Canyon from Sharm el-Sheikh",
-          "country": "Egypt",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/dahab-blue-hole-colored-canyon-snorkel"
-        },
-        {
-          "slug": "acatenango-overnight-hike",
-          "name": "The Acatenango overnight hike from Antigua",
-          "country": "Guatemala",
-          "operators": 13,
-          "url": "https://farout.now/expeditions/acatenango-overnight-hike"
-        },
-        {
-          "slug": "khao-sok-cheow-lan-lake-jungle-cave-tour",
-          "name": "Khao Sok Cheow Lan Lake boat, jungle and cave tour",
-          "country": "Thailand",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/khao-sok-cheow-lan-lake-jungle-cave-tour"
-        },
-        {
-          "slug": "puerto-princesa-underground-river-palawan",
-          "name": "Puerto Princesa Underground River cave expedition, Palawan",
-          "country": "Philippines",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/puerto-princesa-underground-river-palawan"
-        },
-        {
-          "slug": "chiang-mai-mae-taeng-whitewater-rafting",
-          "name": "Mae Taeng River whitewater rafting from Chiang Mai",
-          "country": "Thailand",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/chiang-mai-mae-taeng-whitewater-rafting"
-        },
-        {
-          "slug": "abraham-lake-ice-bubbles-banff",
-          "name": "Abraham Lake ice bubbles from Banff",
-          "country": "Canada",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/abraham-lake-ice-bubbles-banff"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/soleil-hiver-canyons-recifs-volcans-2027"
+      }
     },
     {
       "slug": "kilimanjaro-everest-inca-trail-2027",
       "title": "2027 Guided Multi-Day Treks Shortlist: Kilimanjaro, Everest & Inca Trail",
       "short_title": "2027 Multi-Day Treks Shortlist",
       "season_window": "Booking Window: January to March 2027",
-      "region_kicker": "Tanzania, Nepal, Peru & Morocco · Guided Multi-Day Expeditions",
       "routes_count": 7,
-      "operators_compared": 218,
-      "direct_options": 32,
+      "compared_operators": 218,
+      "booking_options": 32,
       "sellers": [
         "Viator",
         "GetYourGuide",
@@ -380,7 +132,7 @@
         "TourRadar",
         "Discovery World Trekking"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22",
         "Trip.com",
@@ -391,76 +143,23 @@
         "en": "https://farout.now/shortlists/kilimanjaro-everest-inca-trail-2027",
         "es": "https://farout.now/es/listas/kilimanjaro-everest-camino-inca-2027",
         "de": "https://farout.now/de/auswahl/kilimanjaro-everest-inka-trail-2027",
-        "fr": "https://farout.now/fr/selections/kilimandjaro-everest-chemin-inca-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/kilimanjaro-everest-inca-trail-2027"
-      },
-      "routes": [
-        {
-          "slug": "kilimanjaro-machame-route",
-          "name": "Kilimanjaro by the Machame route",
-          "country": "Tanzania",
-          "operators": 24,
-          "url": "https://farout.now/expeditions/kilimanjaro-machame-route"
-        },
-        {
-          "slug": "kilimanjaro-lemosho-route",
-          "name": "Kilimanjaro by the Lemosho route",
-          "country": "Tanzania",
-          "operators": 30,
-          "url": "https://farout.now/expeditions/kilimanjaro-lemosho-route"
-        },
-        {
-          "slug": "everest-base-camp-trek",
-          "name": "The Everest Base Camp trek",
-          "country": "Nepal",
-          "operators": 40,
-          "url": "https://farout.now/expeditions/everest-base-camp-trek"
-        },
-        {
-          "slug": "annapurna-base-camp-trek",
-          "name": "The Annapurna Base Camp trek",
-          "country": "Nepal",
-          "operators": 34,
-          "url": "https://farout.now/expeditions/annapurna-base-camp-trek"
-        },
-        {
-          "slug": "inca-trail-4-day",
-          "name": "The classic Inca Trail to Machu Picchu",
-          "country": "Peru",
-          "operators": 30,
-          "url": "https://farout.now/expeditions/inca-trail-4-day"
-        },
-        {
-          "slug": "salkantay-trek-5-day",
-          "name": "The Salkantay trek to Machu Picchu",
-          "country": "Peru",
-          "operators": 30,
-          "url": "https://farout.now/expeditions/salkantay-trek-5-day"
-        },
-        {
-          "slug": "toubkal-2-day-trek",
-          "name": "Toubkal in two days from Marrakech",
-          "country": "Morocco",
-          "operators": 30,
-          "url": "https://farout.now/expeditions/toubkal-2-day-trek"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/kilimandjaro-everest-chemin-inca-2027"
+      }
     },
     {
       "slug": "africa-wildlife-gorillas-safaris-2027",
       "title": "Africa Safaris & Gorilla Treks Shortlist (2027 Departures)",
       "short_title": "Africa Safaris & Gorillas 2027",
       "season_window": "January to October 2027",
-      "region_kicker": "Tanzania, Uganda, Rwanda, South Africa & Victoria Falls",
       "routes_count": 7,
-      "operators_compared": 58,
-      "direct_options": 25,
+      "compared_operators": 58,
+      "booking_options": 25,
       "sellers": [
         "Viator",
         "GetYourGuide",
         "TourRadar"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22",
         "SafetyWing",
@@ -470,76 +169,23 @@
         "en": "https://farout.now/shortlists/africa-wildlife-gorillas-safaris-2027",
         "es": "https://farout.now/es/listas/africa-safaris-gorilas-2027",
         "de": "https://farout.now/de/auswahl/afrika-safaris-gorillas-2027",
-        "fr": "https://farout.now/fr/selections/afrique-safaris-gorilles-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/africa-wildlife-gorillas-safaris-2027"
-      },
-      "routes": [
-        {
-          "slug": "serengeti-great-migration-safari-8-day",
-          "name": "Serengeti Great Migration 8-day private safari from Arusha",
-          "country": "Tanzania",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/serengeti-great-migration-safari-8-day"
-        },
-        {
-          "slug": "serengeti-great-migration-safari-6-day",
-          "name": "Serengeti Great Migration 6-day safari from Arusha",
-          "country": "Tanzania",
-          "operators": 6,
-          "url": "https://farout.now/expeditions/serengeti-great-migration-safari-6-day"
-        },
-        {
-          "slug": "gorilla-trek-bwindi-3-day",
-          "name": "Gorilla trekking in Bwindi in three days",
-          "country": "Uganda",
-          "operators": 21,
-          "url": "https://farout.now/expeditions/gorilla-trek-bwindi-3-day"
-        },
-        {
-          "slug": "rwanda-gorilla-trek-2-day-from-kigali",
-          "name": "Two-day gorilla treks in Rwanda from Kigali",
-          "country": "Rwanda",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/rwanda-gorilla-trek-2-day-from-kigali"
-        },
-        {
-          "slug": "kruger-3-day-safari-from-johannesburg",
-          "name": "Kruger 3-day safari from Johannesburg",
-          "country": "South Africa",
-          "operators": 13,
-          "url": "https://farout.now/expeditions/kruger-3-day-safari-from-johannesburg"
-        },
-        {
-          "slug": "chobe-2-day-camping-safari-from-victoria-falls",
-          "name": "A night camping inside Chobe National Park, from Victoria Falls, Livingstone or Kasane",
-          "country": "Botswana",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/chobe-2-day-camping-safari-from-victoria-falls"
-        },
-        {
-          "slug": "zambezi-rafting-victoria-falls-full-day",
-          "name": "Full-day Zambezi rafting below Victoria Falls",
-          "country": "Zimbabwe",
-          "operators": 7,
-          "url": "https://farout.now/expeditions/zambezi-rafting-victoria-falls-full-day"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/afrique-safaris-gorilles-2027"
+      }
     },
     {
       "slug": "helicopter-glacier-scenic-flights-2027",
       "title": "Helicopter & Glacier Scenic Flights Shortlist (2027 High-Ticket Trips)",
       "short_title": "Helicopter & Glacier Flights 2027",
       "season_window": "January to December 2027",
-      "region_kicker": "New Zealand, Grand Canyon, Hawaii, Nepal, Iceland & Victoria Falls",
       "routes_count": 10,
-      "operators_compared": 48,
-      "direct_options": 33,
+      "compared_operators": 48,
+      "booking_options": 33,
       "sellers": [
         "Viator",
         "GetYourGuide",
         "TourRadar"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22",
         "Trip.com",
@@ -550,97 +196,23 @@
         "en": "https://farout.now/shortlists/helicopter-glacier-scenic-flights-2027",
         "es": "https://farout.now/es/listas/vuelos-helicoptero-glaciares-2027",
         "de": "https://farout.now/de/auswahl/helikopter-gletscher-rundfluege-2027",
-        "fr": "https://farout.now/fr/selections/vols-helicoptere-glaciers-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/helicopter-glacier-scenic-flights-2027"
-      },
-      "routes": [
-        {
-          "slug": "milford-sound-helicopter-from-queenstown",
-          "name": "Fly to Milford Sound by helicopter and land high in the mountains",
-          "country": "New Zealand",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/milford-sound-helicopter-from-queenstown"
-        },
-        {
-          "slug": "milford-sound-flight-from-queenstown",
-          "name": "Flight from Queenstown to Milford Sound",
-          "country": "New Zealand",
-          "operators": 7,
-          "url": "https://farout.now/expeditions/milford-sound-flight-from-queenstown"
-        },
-        {
-          "slug": "franz-josef-fox-glacier-helicopter-snow-landing",
-          "name": "Helicopter flight to Franz Josef or Fox Glacier",
-          "country": "New Zealand",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/franz-josef-fox-glacier-helicopter-snow-landing"
-        },
-        {
-          "slug": "queenstown-helicopter-alpine-glacier-landing",
-          "name": "Helicopter flight from Queenstown with a landing",
-          "country": "New Zealand",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/queenstown-helicopter-alpine-glacier-landing"
-        },
-        {
-          "slug": "grand-canyon-helicopter-landing-from-las-vegas",
-          "name": "Grand Canyon helicopter flight from Las Vegas",
-          "country": "United States",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/grand-canyon-helicopter-landing-from-las-vegas"
-        },
-        {
-          "slug": "kauai-doors-off-helicopter",
-          "name": "Doors-off helicopter flight over Kauai",
-          "country": "United States",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/kauai-doors-off-helicopter"
-        },
-        {
-          "slug": "oahu-helicopter-tour-doors-off",
-          "name": "Helicopter tour on Oahu",
-          "country": "United States",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/oahu-helicopter-tour-doors-off"
-        },
-        {
-          "slug": "everest-base-camp-helicopter-tour-from-kathmandu",
-          "name": "Everest Base Camp Helicopter Tour from Kathmandu with a Kala Patthar Landing",
-          "country": "Nepal",
-          "operators": 11,
-          "url": "https://farout.now/expeditions/everest-base-camp-helicopter-tour-from-kathmandu"
-        },
-        {
-          "slug": "reykjavik-volcano-glacier-helicopter-landing",
-          "name": "Fly by helicopter over Reykjavik's volcanoes and land on a glacier",
-          "country": "Iceland",
-          "operators": 2,
-          "url": "https://farout.now/expeditions/reykjavik-volcano-glacier-helicopter-landing"
-        },
-        {
-          "slug": "victoria-falls-helicopter-flight",
-          "name": "Helicopter flight over Victoria Falls",
-          "country": "Zimbabwe",
-          "operators": 6,
-          "url": "https://farout.now/expeditions/victoria-falls-helicopter-flight"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/vols-helicoptere-glaciers-2027"
+      }
     },
     {
       "slug": "bioluminescent-bays-snorkeling-scuba-2027",
       "title": "Bioluminescent Bays, Whale Sharks & Reef Scuba Shortlist (Jan to Mar 2027)",
       "short_title": "Bio Bays, Whale Sharks & Scuba 2027",
       "season_window": "January to March 2027",
-      "region_kicker": "Puerto Rico, USVI, Baja Mexico, Hawaii, Curacao, Turks & Caicos & Thailand",
       "routes_count": 10,
-      "operators_compared": 94,
-      "direct_options": 32,
+      "compared_operators": 94,
+      "booking_options": 32,
       "sellers": [
         "Viator",
         "GetYourGuide",
         "Tiqets"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22",
         "Trip.com",
@@ -651,98 +223,24 @@
         "en": "https://farout.now/shortlists/bioluminescent-bays-snorkeling-scuba-2027",
         "es": "https://farout.now/es/listas/bahias-bioluminiscentes-tiburon-ballena-buceo-2027",
         "de": "https://farout.now/de/auswahl/biolumineszenz-walhaie-tauchen-2027",
-        "fr": "https://farout.now/fr/selections/baies-bioluminescentes-requins-baleines-plongee-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/bioluminescent-bays-snorkeling-scuba-2027"
-      },
-      "routes": [
-        {
-          "slug": "vieques-mosquito-bay-night-kayak",
-          "name": "Mosquito Bay night kayak on Vieques",
-          "country": "Puerto Rico",
-          "operators": 8,
-          "url": "https://farout.now/expeditions/vieques-mosquito-bay-night-kayak"
-        },
-        {
-          "slug": "la-parguera-bio-bay-swim-from-san-juan",
-          "name": "La Parguera bio bay swim from San Juan",
-          "country": "Puerto Rico",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/la-parguera-bio-bay-swim-from-san-juan"
-        },
-        {
-          "slug": "st-thomas-night-kayak-tour",
-          "name": "Night kayak tour on St Thomas",
-          "country": "US Virgin Islands",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/st-thomas-night-kayak-tour"
-        },
-        {
-          "slug": "la-paz-whale-shark-snorkel",
-          "name": "Swimming with whale sharks in La Paz",
-          "country": "Mexico",
-          "operators": 15,
-          "url": "https://farout.now/expeditions/la-paz-whale-shark-snorkel"
-        },
-        {
-          "slug": "kona-manta-ray-night-snorkel",
-          "name": "Manta ray night snorkel in Kona",
-          "country": "United States",
-          "operators": 22,
-          "url": "https://farout.now/expeditions/kona-manta-ray-night-snorkel"
-        },
-        {
-          "slug": "waikiki-turtle-canyon-snorkel",
-          "name": "Waikiki turtle snorkel at Turtle Canyon",
-          "country": "United States",
-          "operators": 17,
-          "url": "https://farout.now/expeditions/waikiki-turtle-canyon-snorkel"
-        },
-        {
-          "slug": "oahu-first-scuba-dive-no-certification",
-          "name": "First scuba dive on Oahu",
-          "country": "United States",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/oahu-first-scuba-dive-no-certification"
-        },
-        {
-          "slug": "curacao-first-scuba-dive",
-          "name": "First scuba dive in Curaçao, no certificate needed",
-          "country": "Curaçao",
-          "operators": 10,
-          "url": "https://farout.now/expeditions/curacao-first-scuba-dive"
-        },
-        {
-          "slug": "turks-and-caicos-snorkel-boat-iguana-island",
-          "name": "Half-day snorkel boat in Turks and Caicos",
-          "country": "Turks and Caicos Islands",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/turks-and-caicos-snorkel-boat-iguana-island"
-        },
-        {
-          "slug": "koh-tao-open-water-dive-course",
-          "name": "Open Water dive courses on Koh Tao",
-          "country": "Thailand",
-          "operators": 6,
-          "url": "https://farout.now/expeditions/koh-tao-open-water-dive-course"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/baies-bioluminescentes-requins-baleines-plongee-2027"
+      }
     },
     {
       "slug": "canyons-icewalks-iconic-day-hikes-2027",
       "title": "Ticketed Canyons, Icewalks & Iconic Day Hikes Shortlist (2027)",
       "short_title": "Canyons, Icewalks & Day Hikes 2027",
       "season_window": "January to December 2027",
-      "region_kicker": "Spain, Arizona, Canadian Rockies, Tenerife, New Zealand & Thailand",
       "routes_count": 9,
-      "operators_compared": 54,
-      "direct_options": 31,
+      "compared_operators": 54,
+      "booking_options": 31,
       "sellers": [
         "Viator",
         "GetYourGuide",
         "Tiqets",
         "TourRadar"
       ],
-      "trip_essentials_partners": [
+      "essentials": [
         "DiscoverCars",
         "Stay22",
         "Trip.com"
@@ -751,74 +249,61 @@
         "en": "https://farout.now/shortlists/canyons-icewalks-iconic-day-hikes-2027",
         "es": "https://farout.now/es/listas/canones-caminatas-hielo-rutas-un-dia-2027",
         "de": "https://farout.now/de/auswahl/canyons-eiswanderungen-tagestouren-2027",
-        "fr": "https://farout.now/fr/selections/canyons-marches-glace-randonnees-journee-2027",
-        "markdown_en": "https://farout.now/api/markdown?path=/shortlists/canyons-icewalks-iconic-day-hikes-2027"
-      },
-      "routes": [
-        {
-          "slug": "caminito-del-rey-guided-tour-from-malaga",
-          "name": "Caminito del Rey guided tours from Málaga and the Costa del Sol",
-          "country": "Spain",
-          "operators": 10,
-          "url": "https://farout.now/expeditions/caminito-del-rey-guided-tour-from-malaga"
-        },
-        {
-          "slug": "caminito-del-rey-guided-walk-with-ticket",
-          "name": "Caminito del Rey tickets with a guide, meeting at the gorge",
-          "country": "Spain",
-          "operators": 6,
-          "url": "https://farout.now/expeditions/caminito-del-rey-guided-walk-with-ticket"
-        },
-        {
-          "slug": "lower-antelope-canyon-tour-page-arizona",
-          "name": "Lower Antelope Canyon tour with a Navajo guide",
-          "country": "United States",
-          "operators": 7,
-          "url": "https://farout.now/expeditions/lower-antelope-canyon-tour-page-arizona"
-        },
-        {
-          "slug": "upper-antelope-canyon-tour-page-arizona",
-          "name": "Upper Antelope Canyon tour with a Navajo guide",
-          "country": "United States",
-          "operators": 6,
-          "url": "https://farout.now/expeditions/upper-antelope-canyon-tour-page-arizona"
-        },
-        {
-          "slug": "antelope-canyon-x-secret-canyon-tour-page-arizona",
-          "name": "Antelope Canyon X, Secret Canyon and Deer Canyon tours",
-          "country": "United States",
-          "operators": 7,
-          "url": "https://farout.now/expeditions/antelope-canyon-x-secret-canyon-tour-page-arizona"
-        },
-        {
-          "slug": "banff-johnston-canyon-icewalk",
-          "name": "Johnston Canyon icewalk from Banff",
-          "country": "Canada",
-          "operators": 3,
-          "url": "https://farout.now/expeditions/banff-johnston-canyon-icewalk"
-        },
-        {
-          "slug": "teide-sunset-and-stargazing-tour-tenerife",
-          "name": "Mount Teide sunset & stargazing tour in Tenerife",
-          "country": "Spain",
-          "operators": 5,
-          "url": "https://farout.now/expeditions/teide-sunset-and-stargazing-tour-tenerife"
-        },
-        {
-          "slug": "tongariro-alpine-crossing",
-          "name": "Tongariro Alpine Crossing shuttles and guided walk",
-          "country": "New Zealand",
-          "operators": 6,
-          "url": "https://farout.now/expeditions/tongariro-alpine-crossing"
-        },
-        {
-          "slug": "railay-rock-climbing-half-day",
-          "name": "Half-day rock climbing courses at Railay",
-          "country": "Thailand",
-          "operators": 4,
-          "url": "https://farout.now/expeditions/railay-rock-climbing-half-day"
-        }
-      ]
+        "fr": "https://farout.now/fr/selections/canyons-marches-glace-randonnees-journee-2027"
+      }
+    },
+    {
+      "slug": "hawaii-manta-rays-volcanoes-snorkel-whales-2027",
+      "title": "Hawaii Manta Rays, Volcanoes, Snorkel & Whales Shortlist (Jan to Apr 2027)",
+      "short_title": "Hawaii Manta, Volcanoes & Whales 2027",
+      "season_window": "January to April 2027",
+      "routes_count": 10,
+      "compared_operators": 97,
+      "booking_options": 33,
+      "sellers": [
+        "Viator",
+        "GetYourGuide",
+        "Tiqets"
+      ],
+      "essentials": [
+        "DiscoverCars",
+        "Stay22",
+        "Trip.com",
+        "SafetyWing",
+        "Squaremouth"
+      ],
+      "urls": {
+        "en": "https://farout.now/shortlists/hawaii-manta-rays-volcanoes-snorkel-whales-2027",
+        "es": "https://farout.now/es/listas/hawai-mantarrayas-volcanes-snorkel-ballenas-2027",
+        "de": "https://farout.now/de/auswahl/hawaii-mantas-vulkane-schnorcheln-wale-2027",
+        "fr": "https://farout.now/fr/selections/hawai-raies-manta-volcans-snorkeling-baleines-2027"
+      }
+    },
+    {
+      "slug": "puerto-rico-caribbean-bio-bays-rainforest-reefs-2027",
+      "title": "Puerto Rico & Caribbean Bio Bays, El Yunque & Reefs Shortlist (Jan to Apr 2027)",
+      "short_title": "Puerto Rico & Caribbean Bio Bays 2027",
+      "season_window": "January to April 2027",
+      "routes_count": 9,
+      "compared_operators": 75,
+      "booking_options": 27,
+      "sellers": [
+        "Viator",
+        "GetYourGuide"
+      ],
+      "essentials": [
+        "DiscoverCars",
+        "Stay22",
+        "Trip.com",
+        "SafetyWing",
+        "Squaremouth"
+      ],
+      "urls": {
+        "en": "https://farout.now/shortlists/puerto-rico-caribbean-bio-bays-rainforest-reefs-2027",
+        "es": "https://farout.now/es/listas/puerto-rico-caribe-bahias-bioluminiscentes-el-yunque-2027",
+        "de": "https://farout.now/de/auswahl/puerto-rico-karibik-biolumineszenz-el-yunque-2027",
+        "fr": "https://farout.now/fr/selections/porto-rico-caraibes-baies-bioluminescentes-el-yunque-2027"
+      }
     }
   ]
 }
