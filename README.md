@@ -1,5 +1,23 @@
 # FarOut 2027 Bucket-List Expedition Cost & Permit Benchmarks (30 Datasets)
 
+## Wave Season 2027 Operator Shortlists (9 Clusters, EN / ES / DE / FR)
+
+Live multi-seller comparison hubs covering **75 peak 2027 adventure routes** and **668 operators** across Viator, GetYourGuide, TourRadar, Tiqets, Arctic Adventures, Guide to Iceland, Iceland Highlights, Nomades, Discovery World Trekking, and Kwesa Tours (40 pages total; supports `Accept: text/markdown` and `?party=1..12` group totals). Machine-readable exports: [JSON](datasets/wave-season-2027-shortlists.json) | [CSV](datasets/wave-season-2027-shortlists.csv).
+
+- **Index hubs:** [English](https://farout.now/shortlists) | [Español](https://farout.now/es/listas) | [Deutsch](https://farout.now/de/auswahl) | [Français](https://farout.now/fr/selections)
+
+| Cluster | Routes | Operators | English | Español | Deutsch | Français |
+| --- | ---: | ---: | --- | --- | --- | --- |
+| Arctic & Lapland Jan-Mar 2027 | 10 | 78 | [EN](https://farout.now/shortlists/arctic-northern-lights-husky-snowmobile-2027) | [ES](https://farout.now/es/listas/artico-auroras-trineo-motos-nieve-2027) | [DE](https://farout.now/de/auswahl/arktis-nordlichter-husky-schneemobil-2027) | [FR](https://farout.now/fr/selections/arctique-aurores-chiens-traineau-motoneige-2027) |
+| Iceland Glaciers & Caves 2027 | 5 | 30 | [EN](https://farout.now/shortlists/iceland-ice-caves-glaciers-silfra-2027) | [ES](https://farout.now/es/listas/islandia-cuevas-hielo-glaciares-silfra-2027) | [DE](https://farout.now/de/auswahl/island-eishoehlen-gletscher-silfra-2027) | [FR](https://farout.now/fr/selections/islande-grottes-glace-glaciers-silfra-2027) |
+| Patagonia Glaciers & Treks 2027 | 7 | 36 | [EN](https://farout.now/shortlists/patagonia-glaciers-treks-2027) | [ES](https://farout.now/es/listas/patagonia-glaciares-trekkings-2027) | [DE](https://farout.now/de/auswahl/patagonien-gletscher-trekkings-2027) | [FR](https://farout.now/fr/selections/patagonie-glaciers-treks-2027) |
+| Winter-Sun Peak Jan-Mar 2027 | 10 | 52 | [EN](https://farout.now/shortlists/winter-sun-reefs-canyons-volcanoes-2027) | [ES](https://farout.now/es/listas/sol-invierno-arrecifes-canones-volcanes-2027) | [DE](https://farout.now/de/auswahl/wintersonne-canyons-riffe-vulkane-2027) | [FR](https://farout.now/fr/selections/soleil-hiver-canyons-recifs-volcans-2027) |
+| 2027 Multi-Day Treks Shortlist | 7 | 218 | [EN](https://farout.now/shortlists/kilimanjaro-everest-inca-trail-2027) | [ES](https://farout.now/es/listas/kilimanjaro-everest-camino-inca-2027) | [DE](https://farout.now/de/auswahl/kilimanjaro-everest-inka-trail-2027) | [FR](https://farout.now/fr/selections/kilimandjaro-everest-chemin-inca-2027) |
+| Africa Safaris & Gorillas 2027 | 7 | 58 | [EN](https://farout.now/shortlists/africa-wildlife-gorillas-safaris-2027) | [ES](https://farout.now/es/listas/africa-safaris-gorilas-2027) | [DE](https://farout.now/de/auswahl/afrika-safaris-gorillas-2027) | [FR](https://farout.now/fr/selections/afrique-safaris-gorilles-2027) |
+| Helicopter & Glacier Flights 2027 | 10 | 48 | [EN](https://farout.now/shortlists/helicopter-glacier-scenic-flights-2027) | [ES](https://farout.now/es/listas/vuelos-helicoptero-glaciares-2027) | [DE](https://farout.now/de/auswahl/helikopter-gletscher-rundfluege-2027) | [FR](https://farout.now/fr/selections/vols-helicoptere-glaciers-2027) |
+| Bio Bays, Whale Sharks & Scuba 2027 | 10 | 94 | [EN](https://farout.now/shortlists/bioluminescent-bays-snorkeling-scuba-2027) | [ES](https://farout.now/es/listas/bahias-bioluminiscentes-tiburon-ballena-buceo-2027) | [DE](https://farout.now/de/auswahl/biolumineszenz-walhaie-tauchen-2027) | [FR](https://farout.now/fr/selections/baies-bioluminescentes-requins-baleines-plongee-2027) |
+| Canyons, Icewalks & Day Hikes 2027 | 9 | 54 | [EN](https://farout.now/shortlists/canyons-icewalks-iconic-day-hikes-2027) | [ES](https://farout.now/es/listas/canones-caminatas-hielo-rutas-un-dia-2027) | [DE](https://farout.now/de/auswahl/canyons-eiswanderungen-tagestouren-2027) | [FR](https://farout.now/fr/selections/canyons-marches-glace-randonnees-journee-2027) |
+
 ## European Wave Season 2027 Editions (DE, NL, FR, ES)
 Native-language 2027 multi-day expedition, winter-sun, TourRadar guaranteed-departure, and DiscoverCars self-drive pricing hubs (checked 26 Dec 2026):
 - **Deutsch (DE/AT/CH):** [Abenteuerreisen & Winter-Sonne 2027](https://farout.now/de/expeditionen/2027?utm_source=github&utm_medium=readme&utm_campaign=wave2027-eu-de) | [Open-Data HTML](https://founden-bot.github.io/farout-expedition-cost-dataset-2027/eu-2027-de.html)
