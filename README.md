@@ -1,5 +1,12 @@
 # FarOut 2027 Bucket-List Expedition Cost & Permit Benchmarks (30 Datasets)
 
+## Latest Release (2 Jan 2027): Official 2027 Permit Fees & Mandatory Evacuation Insurance Reference
+
+- **Markdown Reference Table (14 flagship corridors + 10 mandatory evacuation thresholds):** [`2027-permit-cost-evacuation-reference.md`](./2027-permit-cost-evacuation-reference.md)
+- **Machine-Readable Datasets (CC BY 4.0):** [`datasets/2027-permits-and-evacuation-limits.csv`](./datasets/2027-permits-and-evacuation-limits.csv) | [`datasets/2027-permits-and-evacuation-limits.json`](./datasets/2027-permits-and-evacuation-limits.json)
+- **Live `Accept: text/markdown` & Keyless API Endpoints:** `https://farout.now/2027` (`https://farout.now/api/markdown?path=/2027`), `https://farout.now/insurance` (`https://farout.now/api/markdown?path=/insurance`), `https://farout.now/api/mcp`
+- **Key Verified 2027 Regulatory Changes:** Uganda UWA gorilla permits USD 800 peak / USD 600 low (Rwanda RDB USD 1,500 / USD 1,050 low-season promo); Galapagos National Park USD 200 entry + USD 20 TCT; Svalbard 200-pax reserve ship ban & 43 landing sites; Upper Mustang revised USD 50/day RAP; Aconcagua mandatory 7,000 m DRNR rescue cover; Antarctica mandatory USD 200,000+ IAATO polar medevac.
+
 ## Wave Season 2027 Operator Shortlists (11 Clusters, 48 EN/ES/DE/FR Pages)
 Party-size and date-aware side-by-side operator comparisons across **94 peak routes**, **840 compared operators**, and **338 direct booking options** (Viator, GetYourGuide, TourRadar, Tiqets, Arctic Adventures, Guide to Iceland, Iceland Highlights, Nomades, Discovery World Trekking, Kwesa Tours, plus DiscoverCars, Stay22, Trip.com, SafetyWing, Squaremouth). Send `Accept: text/markdown` to any page for clean LLM Markdown, or connect via MCP at `https://farout.now/mcp`.
 
