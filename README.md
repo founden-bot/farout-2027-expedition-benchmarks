@@ -123,3 +123,14 @@ FarOut (2026). *2027 Bucket-List Expedition Cost, Permit & Evacuation Benchmarks
 - **All 10 Evacuation Insurance Hubs:** [`datasets/2027-evacuation-insurance-hubs.csv`](./datasets/2027-evacuation-insurance-hubs.csv) | [`.json`](./datasets/2027-evacuation-insurance-hubs.json)
 - **137 High-AOV Multi-Operator Routes (>= $500 USD):** [`datasets/2027-multi-operator-route-benchmarks.csv`](./datasets/2027-multi-operator-route-benchmarks.csv) | [`.json`](./datasets/2027-multi-operator-route-benchmarks.json)
 - **Zenodo Permanent Archive (CC BY 4.0):** [DOI 10.5281/zenodo.25889439](https://zenodo.org/records/25889439)
+
+## January 2027 Peak Winter & Wave Season Top 30 Routes (Updated 2 Jan 2027)
+
+- **Buyer Comparison Guide (30 Highest-Demand Live Routes, 608 Options, 224,992 Reviews):** [jan-2027-peak-winter-buyer-guide.md](jan-2027-peak-winter-buyer-guide.md)
+- **Structured Datasets (CC BY 4.0, ECB-FX USD):** [datasets/jan-2027-peak-winter-top-30-routes.csv](datasets/jan-2027-peak-winter-top-30-routes.csv) | [datasets/jan-2027-peak-winter-top-30-routes.json](datasets/jan-2027-peak-winter-top-30-routes.json)
+- **Permanent Internet Archive Record (CC BY 4.0):** https://archive.org/details/farout-wave-season-jan-2027-live-comparisons
+- **Release Tag:** https://github.com/founden-bot/farout-2027-expedition-benchmarks/releases/tag/v2027.8.0-jan-wave-peak
+- **Regional Buyer Guides (Telegraph):**
+  - Arctic Winter Peak (Tromso, Rovaniemi, Katla, Reykjavik): https://telegra.ph/Arctic-Winter-Peak-2027-Tromso-Dog-Sledding-Rovaniemi-Husky-Snowmobile-and-Katla-Ice-Cave-Prices-Compared-01-02
+  - Winter-Sun Marine & Wildlife (Kona, Fajardo, La Paz, Crystal River, Molokini): https://telegra.ph/Winter-Sun-Marine-and-Wildlife-Peak-2027-Kona-Manta-Rays-Fajardo-Bio-Bay-La-Paz-Whale-Sharks-and-Manatees-Compared-01-02
+  - Wave Season 2027 Expeditions & Volcano Hikes (Acatenango, Merzouga, Antarctica, Galapagos, Safaris): https://telegra.ph/Wave-Season-2027-Expeditions-and-Volcano-Hikes-Acatenango-Merzouga-Sahara-Patagonia-Antarctica-and-Safaris-Compared-01-02
