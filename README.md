@@ -1,5 +1,10 @@
 # FarOut 2027 Bucket-List Expedition Cost & Permit Benchmarks (30 Datasets)
 
+## January 2027 Wave Season Additions (CC BY 4.0)
+
+- **2027 High-Ticket Expedition Pricing & Operator Reference (273 expeditions, $2,800 to $95,000):** [Markdown Guide](./2027-high-ticket-expeditions-guide.md) | [CSV](./datasets/2027-high-ticket-expeditions.csv) | [JSON](./datasets/2027-high-ticket-expeditions.json) | [Live on Far Out](https://farout.now/big-trips)
+- **2027 Official Permit Costs & Mandatory Evacuation Limits (16 routes):** [Markdown Reference](./2027-permit-cost-evacuation-reference.md) | [CSV](./datasets/2027-permits-and-evacuation-limits.csv) | [JSON](./datasets/2027-permits-and-evacuation-limits.json) | [Live on Far Out](https://farout.now/2027)
+
 ## Latest Release (2 Jan 2027): Official 2027 Permit Fees & Mandatory Evacuation Insurance Reference
 
 - **Markdown Reference Table (14 flagship corridors + 10 mandatory evacuation thresholds):** [`2027-permit-cost-evacuation-reference.md`](./2027-permit-cost-evacuation-reference.md)
