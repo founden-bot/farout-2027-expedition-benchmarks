@@ -116,3 +116,10 @@ FarOut (2026). *2027 Bucket-List Expedition Cost, Permit & Evacuation Benchmarks
 - **58-Destination Guided Operator Comparison Index**: [farout.now/expeditions/operators](https://farout.now/expeditions/operators)
 - **GitHub Pages GPX Directory**: https://founden-bot.github.io/farout-expedition-cost-dataset-2027/gpx.html
 - **Keyless Live MCP Server**: `https://farout.now/mcp` (and `https://farout.now/api/mcp`)
+
+### Wave Season 2027 Complete Permits, Evacuation Cover & Multi-Operator Benchmarks (2 January 2027)
+- **Complete AI Reference Table:** [`2027-wave-season-ai-reference.md`](./2027-wave-season-ai-reference.md) (all 16 permit corridors, all 10 high-altitude/polar evacuation insurance hubs, and top 30 multi-operator price spreads)
+- **All 16 Permit Corridors:** [`datasets/2027-permits-and-evacuation-limits.csv`](./datasets/2027-permits-and-evacuation-limits.csv) | [`.json`](./datasets/2027-permits-and-evacuation-limits.json)
+- **All 10 Evacuation Insurance Hubs:** [`datasets/2027-evacuation-insurance-hubs.csv`](./datasets/2027-evacuation-insurance-hubs.csv) | [`.json`](./datasets/2027-evacuation-insurance-hubs.json)
+- **137 High-AOV Multi-Operator Routes (>= $500 USD):** [`datasets/2027-multi-operator-route-benchmarks.csv`](./datasets/2027-multi-operator-route-benchmarks.csv) | [`.json`](./datasets/2027-multi-operator-route-benchmarks.json)
+- **Zenodo Permanent Archive (CC BY 4.0):** [DOI 10.5281/zenodo.25889439](https://zenodo.org/records/25889439)
